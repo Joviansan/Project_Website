@@ -1,0 +1,89 @@
+<svg width="300" height="200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e0f7fa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#b2ebf2;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3" />
+      <feOffset dx="2" dy="2" result="offsetblur" />
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.5" />
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="300" height="200" fill="url(#bg)" />
+  
+  <!-- Ground -->
+  <path d="M0,150 C50,130 100,160 150,140 C200,120 250,150 300,130 L300,200 L0,200 Z" fill="#81c784" />
+  
+  <!-- Water Droplets -->
+  <g filter="url(#shadow)">
+    <path d="M50,40 C50,20 70,20 70,40 C70,60 50,60 50,40 Z" fill="#29b6f6" opacity="0.8" />
+    <path d="M150,30 C150,10 170,10 170,30 C170,50 150,50 150,30 Z" fill="#29b6f6" opacity="0.8" />
+    <path d="M250,50 C250,30 270,30 270,50 C270,70 250,70 250,50 Z" fill="#29b6f6" opacity="0.8" />
+  </g>
+  
+  <!-- Bamboo Plants -->
+  <g filter="url(#shadow)">
+    <!-- Bamboo 1 -->
+    <rect x="60" y="80" width="10" height="120" rx="5" ry="5" fill="#558b2f" />
+    <rect x="57" y="100" width="16" height="3" rx="1.5" ry="1.5" fill="#33691e" />
+    <rect x="57" y="130" width="16" height="3" rx="1.5" ry="1.5" fill="#33691e" />
+    <rect x="57" y="160" width="16" height="3" rx="1.5" ry="1.5" fill="#33691e" />
+    <path d="M65,80 Q80,70 75,90 Q90,80 70,100" fill="#2e7d32" opacity="0.7" />
+    
+    <!-- Bamboo 2 -->
+    <rect x="160" y="70" width="10" height="130" rx="5" ry="5" fill="#558b2f" />
+    <rect x="157" y="90" width="16" height="3" rx="1.5" ry="1.5" fill="#33691e" />
+    <rect x="157" y="120" width="16" height="3" rx="1.5" ry="1.5" fill="#33691e" />
+    <rect x="157" y="150" width="16" height="3" rx="1.5" ry="1.5" fill="#33691e" />
+    <path d="M165,70 Q180,60 175,80 Q190,70 170,90" fill="#2e7d32" opacity="0.7" />
+    
+    <!-- Bamboo 3 -->
+    <rect x="260" y="90" width="10" height="110" rx="5" ry="5" fill="#558b2f" />
+    <rect x="257" y="110" width="16" height="3" rx="1.5" ry="1.5" fill="#33691e" />
+    <rect x="257" y="140" width="16" height="3" rx="1.5" ry="1.5" fill="#33691e" />
+    <rect x="257" y="170" width="16" height="3" rx="1.5" ry="1.5" fill="#33691e" />
+    <path d="M265,90 Q280,80 275,100 Q290,90 270,110" fill="#2e7d32" opacity="0.7" />
+  </g>
+  
+  <!-- Sun -->
+  <circle cx="40" cy="40" r="20" fill="#ffeb3b" />
+  <g>
+    <line x1="40" y1="10" x2="40" y2="0" stroke="#ffeb3b" stroke-width="2" />
+    <line x1="40" y1="70" x2="40" y2="80" stroke="#ffeb3b" stroke-width="2" />
+    <line x1="10" y1="40" x2="0" y2="40" stroke="#ffeb3b" stroke-width="2" />
+    <line x1="70" y1="40" x2="80" y2="40" stroke="#ffeb3b" stroke-width="2" />
+    <line x1="20" y1="20" x2="13" y2="13" stroke="#ffeb3b" stroke-width="2" />
+    <line x1="60" y1="60" x2="67" y2="67" stroke="#ffeb3b" stroke-width="2" />
+    <line x1="20" y1="60" x2="13" y2="67" stroke="#ffeb3b" stroke-width="2" />
+    <line x1="60" y1="20" x2="67" y2="13" stroke="#ffeb3b" stroke-width="2" />
+  </g>
+  
+  <!-- Recycling Symbol -->
+  <g transform="translate(110, 110) scale(0.5)" filter="url(#shadow)">
+    <circle cx="0" cy="0" r="40" fill="#4caf50" opacity="0.9" />
+    <path d="M0,-20 L10,-5 L-10,-5 Z" fill="white" />
+    <path d="M17,10 L2,20 L2,0 Z" fill="white" transform="rotate(120 0 0)" />
+    <path d="M-17,10 L-2,20 L-2,0 Z" fill="white" transform="rotate(240 0 0)" />
+    <path d="M0,0 L0,-20 A20,20 0 0,1 17,10 Z" fill="white" opacity="0.3" />
+    <path d="M0,0 L17,10 A20,20 0 0,1 -17,10 Z" fill="white" opacity="0.3" />
+    <path d="M0,0 L-17,10 A20,20 0 0,1 0,-20 Z" fill="white" opacity="0.3" />
+  </g>
+  
+  <!-- Earth Symbol -->
+  <g transform="translate(210, 110) scale(0.5)" filter="url(#shadow)">
+    <circle cx="0" cy="0" r="40" fill="#1976d2" opacity="0.9" />
+    <ellipse cx="0" cy="0" rx="30" ry="15" fill="none" stroke="white" stroke-width="2" />
+    <line x1="-30" y1="0" x2="30" y2="0" stroke="white" stroke-width="2" />
+    <line x1="0" y1="-40" x2="0" y2="40" stroke="white" stroke-width="2" />
+    <path d="M-15,-10 Q0,-30 15,-10 Q30,0 15,10 Q0,30 -15,10 Q-30,0 -15,-10" fill="none" stroke="white" stroke-width="2" />
+  </g>
+</svg>

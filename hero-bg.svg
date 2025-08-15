@@ -1,0 +1,70 @@
+<svg width="1200" height="600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2e7d32;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#1b5e20;stop-opacity:0.9" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#grad1)" />
+  
+  <!-- Bamboo Stalks -->
+  <g stroke="#e8f5e9" stroke-width="10" stroke-linecap="round">
+    <!-- Stalk 1 -->
+    <line x1="200" y1="0" x2="200" y2="600" opacity="0.3" />
+    <line x1="210" y1="100" x2="190" y2="100" opacity="0.3" />
+    <line x1="210" y1="200" x2="190" y2="200" opacity="0.3" />
+    <line x1="210" y1="300" x2="190" y2="300" opacity="0.3" />
+    <line x1="210" y1="400" x2="190" y2="400" opacity="0.3" />
+    <line x1="210" y1="500" x2="190" y2="500" opacity="0.3" />
+    
+    <!-- Stalk 2 -->
+    <line x1="400" y1="0" x2="400" y2="600" opacity="0.3" />
+    <line x1="410" y1="150" x2="390" y2="150" opacity="0.3" />
+    <line x1="410" y1="300" x2="390" y2="300" opacity="0.3" />
+    <line x1="410" y1="450" x2="390" y2="450" opacity="0.3" />
+    
+    <!-- Stalk 3 -->
+    <line x1="600" y1="0" x2="600" y2="600" opacity="0.3" />
+    <line x1="610" y1="120" x2="590" y2="120" opacity="0.3" />
+    <line x1="610" y1="240" x2="590" y2="240" opacity="0.3" />
+    <line x1="610" y1="360" x2="590" y2="360" opacity="0.3" />
+    <line x1="610" y1="480" x2="590" y2="480" opacity="0.3" />
+    
+    <!-- Stalk 4 -->
+    <line x1="800" y1="0" x2="800" y2="600" opacity="0.3" />
+    <line x1="810" y1="100" x2="790" y2="100" opacity="0.3" />
+    <line x1="810" y1="200" x2="790" y2="200" opacity="0.3" />
+    <line x1="810" y1="300" x2="790" y2="300" opacity="0.3" />
+    <line x1="810" y1="400" x2="790" y2="400" opacity="0.3" />
+    <line x1="810" y1="500" x2="790" y2="500" opacity="0.3" />
+    
+    <!-- Stalk 5 -->
+    <line x1="1000" y1="0" x2="1000" y2="600" opacity="0.3" />
+    <line x1="1010" y1="150" x2="990" y2="150" opacity="0.3" />
+    <line x1="1010" y1="300" x2="990" y2="300" opacity="0.3" />
+    <line x1="1010" y1="450" x2="990" y2="450" opacity="0.3" />
+  </g>
+  
+  <!-- Bamboo Leaves -->
+  <g fill="#e8f5e9" opacity="0.2">
+    <!-- Leaf Group 1 -->
+    <path d="M220,50 Q270,70 240,100 Q280,120 230,130 Q270,150 220,170 Z" />
+    <path d="M180,120 Q130,140 160,170 Q120,190 170,200 Q130,220 180,240 Z" />
+    
+    <!-- Leaf Group 2 -->
+    <path d="M420,200 Q470,220 440,250 Q480,270 430,280 Q470,300 420,320 Z" />
+    <path d="M380,270 Q330,290 360,320 Q320,340 370,350 Q330,370 380,390 Z" />
+    
+    <!-- Leaf Group 3 -->
+    <path d="M620,100 Q670,120 640,150 Q680,170 630,180 Q670,200 620,220 Z" />
+    <path d="M580,170 Q530,190 560,220 Q520,240 570,250 Q530,270 580,290 Z" />
+    
+    <!-- Leaf Group 4 -->
+    <path d="M820,250 Q870,270 840,300 Q880,320 830,330 Q870,350 820,370 Z" />
+    <path d="M780,320 Q730,340 760,370 Q720,390 770,400 Q730,420 780,440 Z" />
+    
+    <!-- Leaf Group 5 -->
+    <path d="M1020,150 Q1070,170 1040,200 Q1080,220 1030,230 Q1070,250 1020,270 Z" />
+    <path d="M980,220 Q930,240 960,270 Q920,290 970,300 Q930,320 980,340 Z" />
+  </g>
+</svg>
